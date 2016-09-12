@@ -170,14 +170,17 @@ pick 74960bb serio/opencores_ps2: include platform_device.h
 
 ## scet
 *New* character device
+
+```bash
 pick 2b8c3eb scet: Character driver SCET device
 pick 3f734ce scet: Rework driver init and probing
 pick d53445b scet: Cleanups and debug output
-
+```
 
 ## ohs900 
 *New* usb controller 
 
+```bash
 pick 46a5caf BLOB: From Adam - USB host
 pick 9e8bbba USB OHS bits... what is this?
 pick 70ccaa3 ohs900: Rename ohs900.h to ohs900-hcd.h
@@ -194,16 +197,22 @@ pick d09a0d5 Reflect the removal of the "bitmap" #define in hcd.h
 pick 3d59083 OHS900 include definition of prefetch()
 pick c61eaf4 ohs900: Remove superfluous name cast
 pick 93dea34 ohs900: Use min_t() instead of explicit casts
+```
 
 ## asoc - ssm2602
 *New* sound driver, looks good
 
+```bash
 pick a245bde ASoC: ssm2602: add device tree bindings
 pick 5c0fc4b ASoC: ssm2602: add support for 11.025kHz and 22.5kHz sample rates
+```
 
 ## oc-dma 
 *New* dma driver
+
+```bash
 pick f30f502 dma: add driver for wishbone streamer
+```
 
 ## ethoc
 These are patches to the upstream driver. Could just be submitted.
@@ -223,7 +232,8 @@ pick b8801af phy: Reset Micrel PHY at initialization
 
 ## Multiple driver touches - could split into separate patch
 pick fdfb1da openrisc: Remove obsolete __dev* uses in non-mainline drivers
-#  drivers/char/scet.c
-#  drivers/gpio/jbtrivial.c
-#  drivers/usb/host/ohs900-hcd.c
+
+- drivers/char/scet.c
+- drivers/gpio/jbtrivial.c
+- drivers/usb/host/ohs900-hcd.c
   
