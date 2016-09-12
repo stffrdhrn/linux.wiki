@@ -40,7 +40,7 @@ pick c098213 openrisc: add atomic bitops
 pick e66689f openrisc: add cmpxchg and xchg implementations
 pick 59957c3 openrisc: add optimized atomic operations
 pick 0eb877f openrisc: add spinlock implementation
-pick cbc434f openrisc: head: refactor out tlb flush into it's own function
+pick cbc434f openrisc: head: refactor out tlb flush into its own function
 # SMP support
 pick c5778e7 openrisc: select GENERIC_SMP_IDLE_THREAD
 pick 03f6ab9 openrisc: spr_defs: add SPR_COREID and SPR_NUMCORES
