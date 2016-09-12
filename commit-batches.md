@@ -15,7 +15,7 @@ Below are the proposed branched to split different features to these out to.  I 
 # openrisc-core
 These are the core changes which are ready to go upstream.  Points of discussion:
 
-- Should we put spi driver in here?
+- Should we put spi driver in here? gpio, anything else?
 - Should we split out SMP support for first review?
 
 ```bash
