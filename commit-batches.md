@@ -10,13 +10,33 @@ git rebase -i v4.8-rc6         # rebase onto linus's
 # Branches
 Below are the proposed branched to split different features to these out to.  I have done core as a POC which is currently stored at my branch `openrisc-core-4.8`. 
 
+# openrisc-fixes
+These are the core changes which are ready to go upstream. 
 
+```bash
+pick 565d72a Apply transparent_union attribute to union semun
+pick e28b476 openrisc: fix PTRS_PER_PGD define
+pick 9acd54a2 openrisc: restore call-saved regs on sigreturn
+pick e3bfea5 openrisc: Add thread-local storage (TLS) support
+pick 4a54d6f openrisc: copy thread pointer from userregs
+pick ca9751d Ensure icache is properly synchronized when code is written to mem   # added by stafford
+```
 
-# openrisc-core
-These are the core changes which are ready to go upstream.  Points of discussion:
+# openrisc-smp1
+Initial SMP support, published by stefan [https://lkml.org/lkml/2014/7/23/657](https://lkml.org/lkml/2014/7/23/657)
 
-- Should we put spi driver in here? gpio, anything else?
-- Should we split out SMP support for first review?
+```bash
+pick 8e34abc openrisc: add Kconfig for l.lwa and l.swa atomic instructions
+pick d0056a7 openrisc: add atomic bitops
+pick 93fd0ce openrisc: add cmpxchg and xchg implementations
+pick 8990060 openrisc: add atomic operations implementations
+pick b8a2b05 openrisc: include l.swa in check for write data pagefault
+pick 9fdef15 openrisc: add futex_atomic_* implementations
+pick 54d6703 openrisc: add l.lwa/l.swa emulation            # added as per Alan's response
+```
+
+# openrisc-core 
+These are changes that should go later
 
 ```bash
 pick ab086d8 openrisc: use SPARSE_IRQ
@@ -24,24 +44,21 @@ pick eb76d80 Add IO primitives for Wishbone bus
 pick 7e54f5e openrisc: add CONFIG_WISHBONE_BUS_BIG_ENDIAN
 pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano
 pick ce81986 openrisc: add cache way information to cpuinfo            # had confick with upstream cleanup
-pick 565d72a Apply transparent_union attribute to union semun
 pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
 pick c352343 openrisc: tlb miss handler optimizations
 pick 88f85ab openrisc: head: use THREAD_SIZE instead of magic constant
-pick e28b476 openrisc: fix PTRS_PER_PGD define
-pick 9acd54a2 openrisc: restore call-saved regs on sigreturn
 pick e3bfea5 openrisc: Add thread-local storage (TLS) support
 pick 4a54d6f openrisc: copy thread pointer from userregs
 # pick 7fd8a8d openrisc: irq: use irqchip framework                     # obsolete upstream fixes
 pick 3396c43 openrisc: use "scratch sprs" to save regs on exception
 pick f489078 openrisc: add SMP and NR_CPUS Kconfig options
-pick 9d56863 openrisc: add Kconfig for l.lwa and l.swa atomic instructions
-pick c098213 openrisc: add atomic bitops
-pick e66689f openrisc: add cmpxchg and xchg implementations
-pick 59957c3 openrisc: add optimized atomic operations
+# SMP support https://lkml.org/lkml/2014/7/23/657
+# pick 9d56863 openrisc: add Kconfig for l.lwa and l.swa atomic instructions
+# pick c098213 openrisc: add atomic bitops
+# pick e66689f openrisc: add cmpxchg and xchg implementations
+# pick 59957c3 openrisc: add optimized atomic operations
 pick 0eb877f openrisc: add spinlock implementation
 pick cbc434f openrisc: head: refactor out tlb flush into its own function
-# SMP support https://lkml.org/lkml/2014/7/23/657
 pick c5778e7 openrisc: select GENERIC_SMP_IDLE_THREAD
 pick 03f6ab9 openrisc: spr_defs: add SPR_COREID and SPR_NUMCORES
 pick 683734b openrisc: add simple_smp example dts file
@@ -55,8 +72,8 @@ pick 5cfad06 openrisc/head: load r10 from per-cpu current_thread_info_set
 pick bbbd73a irqchip: add initial support for ompic
 pick 9b1b0ba openrisc: select OMPIC
 pick 1da082c openrisc: enable caches on secondary cpus
-pick a966c95 openrisc: include l.swa in check for write data pagefault
-pick d863b06 openrisc: add futex_atomic_* implementations
+# pick a966c95 openrisc: include l.swa in check for write data pagefault
+# pick d863b06 openrisc: add futex_atomic_* implementations
 pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k
 pick 7255e4d openrisc: remove unnecessary stddef.h include
 pick fdfdd3b openrisc: add musl_defconfig
@@ -82,12 +99,11 @@ pick 456953a openrisc: time: make timers work with smp                    # conf
 pick 431fbb2 openrisc: delay: use get_cycles() instead of reading the raw timer
 pick 0f977eb openrisc: smp: init clockevent on secondary cpus
 pick 4223095 openrisc: add example .dts for sockit-multicore fusesoc SoC
-pick 54d6703 openrisc: add l.lwa/l.swa emulation
+# pick 54d6703 openrisc: add l.lwa/l.swa emulation
 pick a728fc8 openrisc: Add optimized memset
 # pick 8b8e1f8 openrisc/time: Migrate to new 'set-state' interface       # already upstream
 pick 2802d43 openrisc: do not clobber r25 when checking COREID
 pick a0876b0e openrisc: default to no-compression initramfs (part deux)
-pick ca9751d Ensure icache is properly synchronized when code is written to mem
 pick e2a49b5 Need not flush dcaches on every core.
 pick a8d9fd2 Need to also flush caches in copy_to_user_page API.
 ```
