@@ -200,11 +200,11 @@ pick 93dea34 ohs900: Use min_t() instead of explicit casts
 ```
 
 ## asoc - ssm2602
-*New* sound driver, looks good
+Sound driver, looks good alreayd upstream
 
 ```bash
-pick a245bde ASoC: ssm2602: add device tree bindings
-pick 5c0fc4b ASoC: ssm2602: add support for 11.025kHz and 22.5kHz sample rates
+# pick a245bde ASoC: ssm2602: add device tree bindings
+# pick 5c0fc4b ASoC: ssm2602: add support for 11.025kHz and 22.5kHz sample rates
 ```
 
 ## oc-dma 
