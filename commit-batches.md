@@ -19,7 +19,8 @@ pick e28b476 openrisc: fix PTRS_PER_PGD define
 pick 9acd54a2 openrisc: restore call-saved regs on sigreturn
 pick e3bfea5 openrisc: Add thread-local storage (TLS) support
 pick 4a54d6f openrisc: copy thread pointer from userregs
-pick ca9751d Ensure icache is properly synchronized when code is written to mem   # added by stafford
+# I remember this is wanted too, but it depends on smp
+# pick ca9751d Ensure icache is properly synchronized when code is written to mem
 ```
 
 # openrisc-smp1
