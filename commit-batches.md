@@ -22,6 +22,9 @@ pick 4a54d6f openrisc: copy thread pointer from userregs
 # I remember this is wanted too, but it depends on smp
 # pick ca9751d Ensure icache is properly synchronized when code is written to mem
 pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # needed to actually build with current toolchains
+pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes
+pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
+pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
 
 ```
 
@@ -45,16 +48,13 @@ These are changes that should go later
 pick ab086d8 openrisc: use SPARSE_IRQ
 pick eb76d80 Add IO primitives for Wishbone bus
 pick 7e54f5e openrisc: add CONFIG_WISHBONE_BUS_BIG_ENDIAN
-pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano
 pick ce81986 openrisc: add cache way information to cpuinfo            # had confick with upstream cleanup
-pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
 pick c352343 openrisc: tlb miss handler optimizations
 pick 88f85ab openrisc: head: use THREAD_SIZE instead of magic constant
 pick e3bfea5 openrisc: Add thread-local storage (TLS) support
 pick 4a54d6f openrisc: copy thread pointer from userregs
 # pick 7fd8a8d openrisc: irq: use irqchip framework                     # obsolete upstream fixes
 pick 3396c43 openrisc: use "scratch sprs" to save regs on exception
-pick f489078 openrisc: add SMP and NR_CPUS Kconfig options
 # SMP support https://lkml.org/lkml/2014/7/23/657
 # pick 9d56863 openrisc: add Kconfig for l.lwa and l.swa atomic instructions
 # pick c098213 openrisc: add atomic bitops
