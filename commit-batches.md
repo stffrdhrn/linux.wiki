@@ -21,6 +21,8 @@ pick e3bfea5 openrisc: Add thread-local storage (TLS) support
 pick 4a54d6f openrisc: copy thread pointer from userregs
 # I remember this is wanted too, but it depends on smp
 # pick ca9751d Ensure icache is properly synchronized when code is written to mem
+pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # needed to actually build with current toolchains
+
 ```
 
 # openrisc-smp1
@@ -75,7 +77,6 @@ pick 9b1b0ba openrisc: select OMPIC
 pick 1da082c openrisc: enable caches on secondary cpus
 # pick a966c95 openrisc: include l.swa in check for write data pagefault
 # pick d863b06 openrisc: add futex_atomic_* implementations
-pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k
 pick 7255e4d openrisc: remove unnecessary stddef.h include
 pick fdfdd3b openrisc: add musl_defconfig
 pick f2eb703 openrisc: remove SPR_ISR* scratch reg hack
