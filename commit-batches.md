@@ -21,10 +21,11 @@ pick e3bfea5 openrisc: Add thread-local storage (TLS) support
 pick 4a54d6f openrisc: copy thread pointer from userregs
 # I remember this is wanted too, but it depends on smp
 # pick ca9751d Ensure icache is properly synchronized when code is written to mem
-pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # needed to actually build with current toolchains
+# pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # squashed by openrisc
 pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes
-pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
-pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
+pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain
+# pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
+# pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
 
 ```
 
