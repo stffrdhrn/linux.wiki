@@ -14,18 +14,21 @@ Below are the proposed branched to split different features to these out to.  I 
 These are the core changes which are ready to go upstream. 
 
 ```bash
-pick 565d72a Apply transparent_union attribute to union semun
-pick e28b476 openrisc: fix PTRS_PER_PGD define
-pick 9acd54a2 openrisc: restore call-saved regs on sigreturn
-pick e3bfea5 openrisc: Add thread-local storage (TLS) support
-pick 4a54d6f openrisc: copy thread pointer from userregs
+pick 565d72a Apply transparent_union attribute to union semun        # BROKEN need to fix/remove
+pick e28b476 openrisc: fix PTRS_PER_PGD define                       # Acked-by: Jonas Bonn <jonas@southpole.se> 
+pick 9acd54a2 openrisc: restore call-saved regs on sigreturn         # BROKEN breaks strace
+pick e3bfea5 openrisc: Add thread-local storage (TLS) support        # NAK need to update spec r10 as TLS
+pick 4a54d6f openrisc: copy thread pointer from userregs             # squashed
 # I remember this is wanted too, but it depends on smp
 # pick ca9751d Ensure icache is properly synchronized when code is written to mem
 # pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # squashed by openrisc
-pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes
-pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain
+pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes  # NAK/updated in v2
+pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain # Tested-by: Guenter Roeck <linux@roeck-us.net>
 # pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
 # pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
+
+pick ec636e9b2 openrisc: Updates after openrisc.net has been lost             # added
+pick 6e01cafbf openrisc: Consolidate setup to use memblock instead of bootmem # Tested-by: Guenter Roeck <linux@roeck-us.net> , Acked-by: Jonas <jonas@southpole.se>
 
 ```
 
@@ -133,11 +136,11 @@ pick eb6b230 openrisc: Add optimized memcpy routine
 pick 687ee7a openrisc: Remove rcS command which enables eth0 by default
 pick b62b8ba openrisc: Kconfig: move write through option into platform
 pick 88bd081 openrisc: update default de0 nano config
-pick 7c4d6d9 openrisc: Updates after openrisc.net has been lost
+# pick 7c4d6d9 openrisc: Updates after openrisc.net has been lost      # moved to fixes
 pick 0a283df openrisc: Ensure we export memcpy
-pick 8fb5ec7 openrisc: Add stefan to maintainers
+# pick 8fb5ec7 openrisc: Add stefan to maintainers                     # moved to fixes
 pick 0bf2ac0 openrisc: Discard unused memcpy routines
-pick 8b6aa7a openrisc: Consolidate setup to use memblock instead of bootmem
+# pick 8b6aa7a openrisc: Consolidate setup to use memblock instead of bootmem # ok from jonas moved to fixes
 pick ae5aa2b openrisc: kconfig: Allow compiling openrisc with frame pointers
 pick 63fa13d openrisc: scripts: Add a util to annotate bare stack traces
 pick 227663c openrisc: scripts: Allow for annotating method trace
