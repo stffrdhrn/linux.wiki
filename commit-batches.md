@@ -11,7 +11,7 @@ git rebase -i v4.8-rc6         # rebase onto linus's
 Below are the proposed branched to split different features to these out to.  I have done core as a POC which is currently stored at my branch `openrisc-core-4.8`. 
 
 # openrisc-fixes
-These are the core changes which are ready to go upstream. 
+These are current changes that are selected for the upstream pull request and review
 
 ```bash
 pick 565d72a Apply transparent_union attribute to union semun        # BROKEN need to fix/remove
@@ -98,12 +98,12 @@ pick 3fdc19a openrisc: improve description of OPENRISC_HAVE_SHADOW_GPRS
 # pick 9fdef15 openrisc: add futex_atomic_* implementations
 pick e26e5b5 irqchip/ompic: increase number of retries
 pick 4330140 irqchip/ompic: use irqsave spinlock
-pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain
-pick 0f44297 openrisc: Fix the bitmask for the unit present register
-pick ab7c034 openrisc: Initial support for the idle state
+# pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain # moved to fixes queue
+pick 0f44297 openrisc: Fix the bitmask for the unit present register      # requested by Sebastian Macke
+pick ab7c034 openrisc: Initial support for the idle state                 # requested by Sebastian Macke
 pick e26afc3 openrisc: add some missing spr registers
 pick 30c1eac openrisc: make cpuinfo per-cpu specific                      # needs spi here
-pick ca0b6ff openrisc: remove local max_low_pfn in setup_arch
+# pick ca0b6ff openrisc: remove local max_low_pfn in setup_arch           # absorbed in shorne memblock changes
 pick 456953a openrisc: time: make timers work with smp                    # conflict with upstream 00c5a0acd11ec157585d290469b6c82ddd816663
 pick 431fbb2 openrisc: delay: use get_cycles() instead of reading the raw timer
 pick 0f977eb openrisc: smp: init clockevent on secondary cpus
