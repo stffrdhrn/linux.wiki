@@ -32,6 +32,7 @@ pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain       # 
 pick e28b476 openrisc: fix PTRS_PER_PGD define                                # Acked-by: Jonas Bonn <jonas@southpole.se> 
 pick ec636e9b2 openrisc: Updates after openrisc.net has been lost             # added
 pick 6e01cafbf openrisc: Consolidate setup to use memblock instead of bootmem # Tested-by: Guenter Roeck <linux@roeck-us.net> , Acked-by: Jonas <jonas@southpole.se>
+pick a966c95 openrisc: include l.swa in check for write data pagefault        # needed as musl has l.swa inxn
 
 ```
 
