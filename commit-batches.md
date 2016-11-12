@@ -14,8 +14,8 @@ Below are the proposed branched to split different features to these out to.  I 
 These are current changes that are selected for the upstream pull request and review
 
 ```bash
-pick 565d72a Apply transparent_union attribute to union semun        # BROKEN need to fix/remove
-pick 9acd54a2 openrisc: restore call-saved regs on sigreturn         # NAK breaks strace
+# pick 565d72a Apply transparent_union attribute to union semun      # BROKEN need to fix/remove (removed, musl works fine no abi issue)
+pick 9acd54a2 openrisc: restore call-saved regs on sigreturn         # NAK Confirmed no issue with strace updated message
 pick e3bfea5 openrisc: Add thread-local storage (TLS) support        # NAK need to update spec r10 as TLS
 
 # pick 4a54d6f openrisc: copy thread pointer from userregs             # squashed
