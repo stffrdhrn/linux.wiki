@@ -10,31 +10,7 @@ git rebase -i v4.8-rc6         # rebase onto linus's
 # Branches
 Below are the proposed branched to split different features to these out to.  I have done core as a POC which is currently stored at my branch `openrisc-core-4.8`. 
 
-# openrisc-fixes
-These are current changes that are selected for the upstream pull request and review
 
-```bash
-# pick 565d72a Apply transparent_union attribute to union semun      # BROKEN need to fix/remove (removed, musl works fine no abi issue)
-pick 9acd54a2 openrisc: restore call-saved regs on sigreturn         # NAK Confirmed no issue with strace updated message
-pick e3bfea5 openrisc: Add thread-local storage (TLS) support        # NAK need to update spec r10 as TLS
-
-# pick 4a54d6f openrisc: copy thread pointer from userregs             # squashed
-# pick ca9751d Ensure icache is properly synchronized when code is written to mem # I remember this is wanted too, but it depends on smp
-# pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # squashed 
-# pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes  # NAK/updated in v2
-# pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
-# pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
-
-pick 2da8e658 openrisc: add NR_CPUS Kconfig default value
-pick 8b991473 openrisc: remove the redundant of_platform_populate
-
-pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain       # Tested-by: Guenter Roeck <linux@roeck-us.net>
-pick e28b476 openrisc: fix PTRS_PER_PGD define                                # Acked-by: Jonas Bonn <jonas@southpole.se> 
-pick ec636e9b2 openrisc: Updates after openrisc.net has been lost             # added
-pick 6e01cafbf openrisc: Consolidate setup to use memblock instead of bootmem # Tested-by: Guenter Roeck <linux@roeck-us.net> , Acked-by: Jonas <jonas@southpole.se>
-pick a966c95 openrisc: include l.swa in check for write data pagefault        # needed as musl has l.swa inxn
-
-```
 
 # openrisc-smp1
 Initial SMP support, published by stefan [https://lkml.org/lkml/2014/7/23/657](https://lkml.org/lkml/2014/7/23/657)
@@ -263,3 +239,30 @@ pick fdfb1da openrisc: Remove obsolete __dev* uses in non-mainline drivers
 - drivers/gpio/jbtrivial.c
 - drivers/usb/host/ohs900-hcd.c
   
+## PAST Merged
+
+# openrisc-fixes (merged 4.10)
+These are current changes that are selected for the upstream pull request and review
+
+```bash
+# pick 565d72a Apply transparent_union attribute to union semun      # BROKEN need to fix/remove (removed, musl works fine no abi issue)
+pick 9acd54a2 openrisc: restore call-saved regs on sigreturn         # NAK Confirmed no issue with strace updated message
+pick e3bfea5 openrisc: Add thread-local storage (TLS) support        # NAK need to update spec r10 as TLS
+
+# pick 4a54d6f openrisc: copy thread pointer from userregs             # squashed
+# pick ca9751d Ensure icache is properly synchronized when code is written to mem # I remember this is wanted too, but it depends on smp
+# pick 09fc079 openrisc: set OUTPUT_FORMAT to elf32-or1k     # squashed 
+# pick f489078 openrisc: add SMP and NR_CPUS Kconfig options # needed by Kconfig changes  # NAK/updated in v2
+# pick 9a79d8c openrisc: Add DTS and defconfig for DE0-Nano  # needed to test on my hardware
+# pick fcdf735 openrisc: Differentiate defconfigs by CONFIG_LOCALVERSION
+
+pick 2da8e658 openrisc: add NR_CPUS Kconfig default value
+pick 8b991473 openrisc: remove the redundant of_platform_populate
+
+pick 441f8c8 openrisc: Support both old (or32) and new (or1k) toolchain       # Tested-by: Guenter Roeck <linux@roeck-us.net>
+pick e28b476 openrisc: fix PTRS_PER_PGD define                                # Acked-by: Jonas Bonn <jonas@southpole.se> 
+pick ec636e9b2 openrisc: Updates after openrisc.net has been lost             # added
+pick 6e01cafbf openrisc: Consolidate setup to use memblock instead of bootmem # Tested-by: Guenter Roeck <linux@roeck-us.net> , Acked-by: Jonas <jonas@southpole.se>
+pick a966c95 openrisc: include l.swa in check for write data pagefault        # needed as musl has l.swa inxn
+
+```
