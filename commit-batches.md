@@ -232,7 +232,7 @@ These are patches to the upstream driver. Could just be submitted.
 
 ```bash
 pick 09620c2 increase number of ethoc buffers
-pick f814919 ethoc: use big endian accessors on OpenRISC Wishbone
+# pick f814919 ethoc: use big endian accessors on OpenRISC Wishbone # dev now supports big endian
 pick 6a3e160 ethoc: add version info to compatible string
 ```
 
