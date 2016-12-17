@@ -10,7 +10,11 @@ git rebase -i v4.8-rc6         # rebase onto linus's
 # Branches
 Below are the proposed branched to split different features to these out to.  I have done core as a POC which is currently stored at my branch `openrisc-core-4.8`. 
 
+# openrisc-next (4.11)
 
+```
+
+```
 
 # openrisc-smp1
 Initial SMP support, published by stefan [https://lkml.org/lkml/2014/7/23/657](https://lkml.org/lkml/2014/7/23/657)
@@ -22,6 +26,12 @@ pick 93fd0ce openrisc: add cmpxchg and xchg implementations
 pick 8990060 openrisc: add atomic operations implementations
 pick b8a2b05 openrisc: include l.swa in check for write data pagefault
 pick 9fdef15 openrisc: add futex_atomic_* implementations
+pick 683734b openrisc: add simple_smp example dts file
+pick 3be988f openrisc: initial SMP support
+
+pick 30c1eac openrisc: make cpuinfo per-cpu specific                      # needs spi here
+pick 456953a openrisc: time: make timers work with smp                    # conflict with upstream 00c5a0acd11ec157585d290469b6c82ddd816663
+pick 4223095 openrisc: add example .dts for sockit-multicore fusesoc SoC
 pick 54d6703 openrisc: add l.lwa/l.swa emulation            # added as per Alan's response
 ```
 
@@ -29,14 +39,14 @@ pick 54d6703 openrisc: add l.lwa/l.swa emulation            # added as per Alan'
 These are changes that should go later
 
 ```bash
-pick ab086d8 openrisc: use SPARSE_IRQ
-pick eb76d80 Add IO primitives for Wishbone bus
+pick ab086d8 openrisc: use Spick 456953a openrisc: time: make timers work with smp                    # conflict with upstream 00c5a0acd11ec157585d290469b6c82ddd816663PARSE_IRQ
+pick eb76d80 Addpick 54d6703 openrisc: add l.lwa/l.swa emulation            # added as per Alan's response IO primitives for Wishbone bus
 pick 7e54f5e openrisc: add CONFIG_WISHBONE_BUS_BIG_ENDIAN
 pick ce81986 openrisc: add cache way information to cpuinfo            # had confick with upstream cleanup
 pick c352343 openrisc: tlb miss handler optimizations
 pick 88f85ab openrisc: head: use THREAD_SIZE instead of magic constant
-pick e3bfea5 openrisc: Add thread-local storage (TLS) support
-pick 4a54d6f openrisc: copy thread pointer from userregs
+# pick e3bfea5 openrisc: Add thread-local storage (TLS) support
+# pick 4a54d6f openrisc: copy thread pointer from userregs
 # pick 7fd8a8d openrisc: irq: use irqchip framework                     # obsolete upstream fixes
 pick 3396c43 openrisc: use "scratch sprs" to save regs on exception
 # SMP support https://lkml.org/lkml/2014/7/23/657
@@ -48,8 +58,9 @@ pick 0eb877f openrisc: add spinlock implementation
 pick cbc434f openrisc: head: refactor out tlb flush into its own function
 pick c5778e7 openrisc: select GENERIC_SMP_IDLE_THREAD
 pick 03f6ab9 openrisc: spr_defs: add SPR_COREID and SPR_NUMCORES
-pick 683734b openrisc: add simple_smp example dts file
-pick 3be988f openrisc: initial SMP support
+# intial SMP
+# pick 683734b openrisc: add simple_smp example dts file
+# pick 3be988f openrisc: initial SMP support
 pick 425d203 openrisc: create a current_pgd for each cpu
 pick b237342 openrisc/smp: implement IPI
 pick c4737e6 openrisc/smp: initialize current_pgd in __cpu_up
@@ -79,12 +90,12 @@ pick 4330140 irqchip/ompic: use irqsave spinlock
 pick 0f44297 openrisc: Fix the bitmask for the unit present register      # requested by Sebastian Macke
 pick ab7c034 openrisc: Initial support for the idle state                 # requested by Sebastian Macke
 pick e26afc3 openrisc: add some missing spr registers
-pick 30c1eac openrisc: make cpuinfo per-cpu specific                      # needs spi here
+# pick 30c1eac openrisc: make cpuinfo per-cpu specific                      # needs spi here
 # pick ca0b6ff openrisc: remove local max_low_pfn in setup_arch           # absorbed in shorne memblock changes
-pick 456953a openrisc: time: make timers work with smp                    # conflict with upstream 00c5a0acd11ec157585d290469b6c82ddd816663
+# pick 456953a openrisc: time: make timers work with smp                    # conflict with upstream 00c5a0acd11ec157585d290469b6c82ddd816663
 pick 431fbb2 openrisc: delay: use get_cycles() instead of reading the raw timer
 pick 0f977eb openrisc: smp: init clockevent on secondary cpus
-pick 4223095 openrisc: add example .dts for sockit-multicore fusesoc SoC
+# pick 4223095 openrisc: add example .dts for sockit-multicore fusesoc SoC
 # pick 54d6703 openrisc: add l.lwa/l.swa emulation
 pick a728fc8 openrisc: Add optimized memset
 # pick 8b8e1f8 openrisc/time: Migrate to new 'set-state' interface       # already upstream
