@@ -240,7 +240,7 @@ pick 6a3e160 ethoc: add version info to compatible string
 These are patches to the upstream driver. Could just be submitted.
 
 ```bash
-pick b8801af phy: Reset Micrel PHY at initialization
+# pick b8801af phy: Reset Micrel PHY at initialization  # driver rewirtten patch doesnt apply, probably already fixed upstream
 ```
 
 ## Multiple driver touches - could split into separate patch
