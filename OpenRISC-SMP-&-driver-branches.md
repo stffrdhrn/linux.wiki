@@ -9,7 +9,9 @@ The patches are each split into a separate branch.
 * Listed below in order of my priority please let me know if something is more important that the other
 * If there is no todo list I haven't looked at it yet, or didn't have time to update this wiki
 
-## [openrisc-4.12-smp](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-smp)
+## SMP Support
+
+* Branch - [openrisc-4.12-smp](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-smp)
 SMP support for the openrisc architecture
 
 ### TODO
@@ -18,10 +20,14 @@ SMP support for the openrisc architecture
 * The `ompic` driver needs review by drivers team (gregkh)
 * Testing
 
-## [openrisc-4.12-gpio-jbtrivial](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-gpio-jbtrivial)
+## Driver - gpio jbtrivial
+* Branch - [openrisc-4.12-gpio-jbtrivial](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-gpio-jbtrivial)
 GPIO driver
 
-## [openrisc-4.12-spi-oc-simple](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-spi-oc-simple)
+## Driver - spi spi-oc-simple
+
+* branch - [openrisc-4.12-spi-oc-simple](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-spi-oc-simple)
+
 SPI for the oc simple core.  There is another core spi-oc-tiny already in the kernel.  It doesn't have all the features on spi-oc-simple
 
 ### TODO
@@ -29,16 +35,26 @@ SPI for the oc simple core.  There is another core spi-oc-tiny already in the ke
 * Need to remove dependency on cpuinfo used to get frequency and calc baudrate 
 * Need review from drivers team (gregkh)
 
-## [openrisc-4.12-usb-ohs900](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-usb-ohs900)
+## Driver - usb host ohs900
+
+* branch - [openrisc-4.12-usb-ohs900](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-usb-ohs900)
+
 USB host interface or opencores usb host. 
 
-## [openrisc-4.12-char-scet](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-char-scet)
-Not sure what this is
+## Driver - dma wbstreamer
 
-## [openrisc-4.12-dma-wbstreamer](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-dma-wbstreamer)
+* branch - [openrisc-4.12-dma-wbstreamer](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-dma-wbstreamer)
+
 DMA driver using the wishbone streamer core from Olof
 
-## [openrisc-4.12-ps2-oc](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-ps2-oc)
+## Driver - ps2 oc
+
+* branch - [openrisc-4.12-ps2-oc](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-ps2-oc)
+
 PS2 driver from stefan
   
+# Driver - char scet
 
+* branch - [openrisc-4.12-char-scet](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-char-scet)
+
+Not sure what this is, it mentions arc  timer
