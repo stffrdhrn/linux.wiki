@@ -12,6 +12,7 @@ The patches are each split into a separate branch.
 ## SMP Support
 
 * Branch - [openrisc-4.12-smp](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-smp)
+
 SMP support for the openrisc architecture
 
 ### TODO
@@ -22,10 +23,10 @@ SMP support for the openrisc architecture
 
 ## Driver - gpio jbtrivial
 * Branch - [openrisc-4.12-gpio-jbtrivial](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-gpio-jbtrivial)
+
 GPIO driver
 
 ## Driver - spi spi-oc-simple
-
 * branch - [openrisc-4.12-spi-oc-simple](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-spi-oc-simple)
 
 SPI for the oc simple core.  There is another core spi-oc-tiny already in the kernel.  It doesn't have all the features on spi-oc-simple
@@ -36,25 +37,21 @@ SPI for the oc simple core.  There is another core spi-oc-tiny already in the ke
 * Need review from drivers team (gregkh)
 
 ## Driver - usb host ohs900
-
 * branch - [openrisc-4.12-usb-ohs900](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-usb-ohs900)
 
 USB host interface or opencores usb host. 
 
 ## Driver - dma wbstreamer
-
 * branch - [openrisc-4.12-dma-wbstreamer](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-dma-wbstreamer)
 
 DMA driver using the wishbone streamer core from Olof
 
 ## Driver - ps2 oc
-
 * branch - [openrisc-4.12-ps2-oc](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-ps2-oc)
 
 PS2 driver from stefan
   
 # Driver - char scet
-
 * branch - [openrisc-4.12-char-scet](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-char-scet)
 
 Not sure what this is, it mentions arc  timer
