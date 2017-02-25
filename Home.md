@@ -1,3 +1,8 @@
 Welcome to Stafford's linux wiki!
 
-I am trying to work on separating out the [[openrisc commits into batches|commit-batches]] of features which can be reviewed in chunks and submitted upstream. 
+
+
+Currently working on getting [[openrisc SMP and Drivers|copenrisc-smp-driver-branches]] prepared for the 4.12 (next series).
+
+
+Previously here I was using the method of [[openrisc commits into batches|commit-batches]] of features which can be reviewed in chunks and submitted upstream.  Most of that work is done. See above.
