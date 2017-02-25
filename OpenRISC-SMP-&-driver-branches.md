@@ -26,6 +26,10 @@ SMP support for the openrisc architecture
 
 GPIO driver
 
+### TODO 
+* remove stuff like `xlnx,data-offset`
+* init of device tree seems wrong
+
 ## Driver - spi spi-oc-simple
 * branch - [openrisc-4.12-spi-oc-simple](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-spi-oc-simple)
 
