@@ -20,6 +20,7 @@ SMP support for the openrisc architecture
 * The `spinlocks` implementation should change to qrwlocks and qspinlocks (suggested by peter z)
 * The `ompic` driver needs review by drivers team (gregkh)
 * Testing
+* Fix hack in `time: make timers work with smp`
 
 ## Driver - gpio jbtrivial
 * Branch - [openrisc-4.12-gpio-jbtrivial](https://github.com/stffrdhrn/linux/commits/openrisc-4.12-gpio-jbtrivial)
